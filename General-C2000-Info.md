@@ -2,7 +2,7 @@
 ***
 ##### Table of Contents  
 [Description](https://github.com/empireryan/SolarExplorer/wiki/General-C2000-Info#description)  
-[Why The Piccolo?](https://github.com/empireryan/SolarExplorer/wiki/General-C2000-Info#why-is-the-piccolo-the-right-µc-for-the-hybrid-inverter)
+[Why The Piccolo?](https://github.com/empireryan/SolarExplorer/wiki/General-C2000-Info#why-is-the-piccolo-the-right-µc-for-the-hybrid-inverter)<br>
 [Features](https://github.com/empireryan/SolarExplorer/wiki/General-C2000-Info#features)  
 [Control Peripherals](https://github.com/empireryan/SolarExplorer/wiki/General-C2000-Info#control-peripherals)  
 [Voltage Regulation](https://github.com/empireryan/SolarExplorer/wiki/General-C2000-Info#on-chip-voltage-regulator)  
